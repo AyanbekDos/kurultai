@@ -22,6 +22,8 @@ Grok: *"pure self-congratulatory bait."* Kimi: *"You brought a landing page to a
 
 The full transcript is in [`examples/launch-post-redteam.md`](examples/launch-post-redteam.md) - model outputs unedited; the judge section, the card's survival line and an intro note were added by the chair (Claude Code), which is the designed workflow. The provider column of its run-stats table shows the ladder rerouting mid-run (the raw console log with the `http 503` fallback notes is [next to it](examples/launch-post-redteam-console.txt)). Total attacker cost: $0.04.
 
+Bonus experiment: a fresh solo Claude Fable 5 session got the same attack brief as the council. Neither won clean - solo found 4 strikes the council missed, the council found 3 solo missed. Scoreboard, caveats and both raw outputs: [`examples/solo-fable5-vs-council.md`](examples/solo-fable5-vs-council.md).
+
 ## Quickstart
 
 One key is enough (OpenRouter alone covers every default model; Perplexity alone covers only part of the panels - it is a grounding and fallback rung):
