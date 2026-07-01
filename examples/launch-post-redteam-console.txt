@@ -1,0 +1,20 @@
+$ python3 council.py redteam launch-post-v1.md --lang en
+
+-> round 1: 5 voices in parallel: logician, rival, operator, user_advocate, chaos
+  + 1/5 rival grok-4.3 via pplx 9.4s 781->568 tok ~$0.012 (fallback after clodex: http 503, clodex: http 503)
+  + 2/5 logician gpt-5.4 via clodex 10.9s 600->490 tok ~$0.006
+  + 3/5 user_advocate claude-sonnet-4-6 via pplx 18.1s 728->508 tok ~$0.010 (fallback after clodex: http 503, clodex: http 503)
+  + 4/5 operator kimi-k2.6 via openrouter 67.5s 606->3.6k tok ~$0.009 (fallback after clodex: http 503, clodex: http 503)
+  + 5/5 chaos glm-5.2 via openrouter 130.2s 613->3.0k tok ~$0.007 (fallback after clodex: http 503, clodex: http 503)
+  [5/5] rival: Title + first sentence is pure self-congratulatory bait ("I made Claude Code the free judge") tha...
+  [5/5] logician: This reads like a product pitch disguised as a community post, and Reddit will smell that instant...
+  [5/5] user_advocate: The post opens by insulting the reader's current workflow ("every model flatters you") before pro...
+
+========== DONE -> judge section is filled by Claude Code ===========
+runs/redteam-redteam-20260702-030903.md
+
+# Notes: "clodex" is the author's custom first-rung endpoint (custom_name in
+# forge.json). It was returning 503s for most of the run; four of five voices
+# rerouted to Perplexity/OpenRouter, one got through when it recovered.
+# This console log is copied verbatim from the actual run; the path on the
+# command line is shortened (the original pointed into a scratch directory).
